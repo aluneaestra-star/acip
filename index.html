@@ -4,10 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="theme-color" content="#424B38">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="application-name" content="Acip">
+
   <title>Acip</title>
+
   <link rel="icon" type="image/jpeg" href="./1798629820104.jpg">
-<link rel="apple-touch-icon" href="./1798629820104.jpg">
+  <link rel="manifest" href="./manifest.json">
 
   <style>
     * {
@@ -47,7 +52,7 @@
       font-size: 13px;
     }
 
-    .chat {
+    main {
       flex: 1;
       min-height: 0;
     }
@@ -64,10 +69,10 @@
 <body>
   <header>
     <div class="name">Acip</div>
-    <div class="tagline">Watashi no tonari.</div>
+    <div class="tagline">Watashi no tonari de.</div>
   </header>
 
-  <main class="chat">
+  <main>
     <iframe
       src="https://api.chatlab.com/aichat/iframe?apiKey=67686353-5ccf-4c74-97ab-0abfb340b66a&iFrameMode=true&aichatbotProviderId=f9e9c5e4-6d1a-4b8c-8d3f-3f9e9c5e46d1"
       allow="microphone; autoplay">
