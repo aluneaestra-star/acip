@@ -1,0 +1,19 @@
+
+{
+  "id": "./",
+  "name": "Acip",
+  "short_name": "Acip",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#424B38",
+  "theme_color": "#424B38",
+  "icons": [
+    {
+      "src": "./1798629820104.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
