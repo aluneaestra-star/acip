@@ -5,13 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#424B38">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="application-name" content="Acip">
+  <meta name="apple-mobile-web-app-capable" content="yes">
 
   <title>Acip</title>
-
-  <link rel="icon" type="image/jpeg" href="./1798629820104.jpg">
-  <link rel="manifest" href="./manifest.json">
 
   <style>
     * {
@@ -20,67 +16,22 @@
 
     html, body {
       margin: 0;
-      padding: 0;
       width: 100%;
-      height: 100%;
-      overflow: hidden;
+      min-height: 100%;
       background: #424B38;
-      font-family: Arial, sans-serif;
     }
 
     body {
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      flex-shrink: 0;
-      height: 68px;
-      padding: 12px 20px;
-      background: #424B38;
-      border-bottom: 1px solid #59634D;
-    }
-
-    .name {
-      color: #F2EEE4;
-      font-size: 23px;
-      font-weight: 600;
-    }
-
-    .tagline {
-      color: #B7AA91;
-      font-size: 12px;
-      margin-top: 3px;
-    }
-
-    main {
-      flex: 1;
-      min-height: 0;
-      width: 100%;
-    }
-
-    iframe {
-      display: block;
-      width: 100%;
-      height: 100%;
-      border: none;
-      background: #fff;
+      min-height: 100vh;
     }
   </style>
+
+  <script>
+    window.aichatbotApiKey = "67686353-5ccf-4c74-97ab-0abfb340b66a";
+    window.aichatbotProviderId = "f9e9c5e4-6d1a-4b8c-8d3f-3f9e9c5e46d1";
+  </script>
+  <script src="https://script.chatlab.com/aichatbot.js" id="67686353-5ccf-4c74-97ab-0abfb340b66a" defer></script>
 </head>
-
 <body>
-  <header>
-    <div class="name">Acip</div>
-    <div class="tagline">Watashi no tonari de.</div>
-  </header>
-
-  <main>
-    <iframe
-      src="https://app.chatlab.com/#/shareclient?apiKey=67686353-5ccf-4c74-97ab-0abfb340b66a&providerId=f9e9c5e4-6d1a-4b8c-8d3f-3f9e9c5e46d1&mode=iframe"
-      allow="microphone; autoplay"
-      title="Acip Chat">
-    </iframe>
-  </main>
 </body>
 </html>
